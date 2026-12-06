@@ -2,6 +2,8 @@
 .buttonDownload {
 	display: flex;
 	position: relative;
+	width: 22rem;
+	max-width: none;
 	padding: 10px 25px;
 	background-color: transparent;
 	color: var(--black);
@@ -11,9 +13,13 @@
     align-items: center;
 	text-indent: 15px;
     font-weight: 700;
-    white-space: pre;
+    white-space: nowrap;
     box-shadow: 7px 7px 20px 0px rgba(0,0,0,.1),
     4px 4px 5px 0px rgba(0,0,0,.1);
+}
+
+.mas-info-btn .cssbuttons-io-button {
+    width: 22rem;
 }
 
 body.dark .buttonDownload {
@@ -141,6 +147,11 @@ section .row .columns ul li p span{
     color: var(--black);
 }
 
+.sobre-mi .row .columns ul li p a.about-email {
+    color: #000;
+    text-transform: lowercase;
+}
+
 section .row .columns .mas-info{
     display: flex;
     flex-direction: column;
@@ -260,6 +271,17 @@ section .row .columns .skill img:hover {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     grid-gap: 5rem;
+}
+
+.skill-category h4{
+    color: var(--black);
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.skill-category .skill{
+    justify-content: center;
 }
 
 .skills-img {

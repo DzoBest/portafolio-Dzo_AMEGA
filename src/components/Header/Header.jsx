@@ -5,6 +5,7 @@ import { Link } from 'react-scroll';
 
 /* React router */
 import { NavLink } from 'react-router-dom';
+import frenchFlag from '../../img/fr.svg';
 
 /* DarkMode */
 import DarkMode from '../DarkMode/DarkMode';
@@ -35,7 +36,7 @@ const Header = () => {
             <div id="menu-btn" className="fas fa-bars" onClick={menuDesplegable}></div>
 
             <NavLink className="logo" to="/">
-                <p>=(<span>NAHUEL61920</span>)=></p>
+                <p>=(<span>DZO</span>)=></p>
             </NavLink>
 
             <nav className="navbar">
@@ -49,12 +50,6 @@ const Header = () => {
                     <FormattedMessage
                         id='about'
                         defaultMessage='About me'
-                    />
-                </Link>
-                <Link to="servicios" spy={true} offset={-150} href="#servicios">
-                    <FormattedMessage
-                        id='services'
-                        defaultMessage='Services'
                     />
                 </Link>
                 <Link to="proyectos" spy={true} offset={-150} href="#proyectos">
@@ -71,7 +66,7 @@ const Header = () => {
                 </Link>
                 <div id="buttons">
                     <img onClick={() => idioma.selectLanguage('en-US')} src="https://nahuel61920.github.io/Portafoliovirtual/img/en.png" alt="EEUU" />
-                    <img onClick={() => idioma.selectLanguage('es-ES')} src="https://nahuel61920.github.io/Portafoliovirtual/img/es.png" alt="España" />
+                    <img onClick={() => idioma.selectLanguage('fr-FR')} src={frenchFlag} alt="Français" />
                 </div>
             </nav>
             <div className="switch" id="switch">

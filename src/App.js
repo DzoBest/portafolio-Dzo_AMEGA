@@ -1,14 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import {
+    Navigate,
     Route,
     Routes,
 } from "react-router-dom";
 import './App.css';
+import { FormattedMessage } from 'react-intl';
 
 /* Pages */
 import Home from "./pages/Home/HomePage";
 import About from "./pages/About/AboutPage";
-import Services from "./pages/Service/ServicesPage";
 import Project from "./pages/Project/ProjectPage";
 import ProjectApp from "./pages/Project/ProjectApp";
 import ProjectGame from "./pages/Project/ProjectGame";
@@ -33,8 +34,8 @@ function App() {
 
                     <div className='loading-pag'>
                         <div className="loader">
-                            <span>=(Nahuel61920)=></span>
-                            <span>=(Nahuel61920)=></span>
+                            <span>=(<FormattedMessage id="loading-name" defaultMessage="Dzo Junior AMEGA" />)=&gt;</span>
+                            <span>=(<FormattedMessage id="loading-name" defaultMessage="Dzo Junior AMEGA" />)=&gt;</span>
                         </div>
                     </div>
 
@@ -43,7 +44,7 @@ function App() {
                     <Routes>
                         <Route path="/" element={<Home />}></Route>
                         <Route exact path="/about" element={<About />}></Route>
-                        <Route exact path="/service" element={<Services />}></Route>
+                        <Route exact path="/service" element={<Navigate to="/" replace />} />
                         <Route exact path="/project" element={<Project />}></Route>
                         <Route exact path="/project/app" element={<ProjectApp />} />
                         <Route exact path="/project/game" element={<ProjectGame />} />

@@ -34,6 +34,9 @@
 
 .wrapper {
     margin: 2rem;
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
 }
 .wrapper .button{
     display: flex;
@@ -41,8 +44,7 @@
     justify-content: flex-start;
     height: 60px;
     width: 60px;
-    float: left;
-    margin: 0 2rem;
+    margin: 0;
     overflow: hidden;
     color: #000;
     background: var(--green);
@@ -107,6 +109,10 @@
 
 .titulo .redes-sociales{
     display: none;
+}
+
+.titulo .redes-sociales a {
+    padding: 2rem;
 }
 
 .scroll-down {

@@ -4,6 +4,7 @@ import './Header.css';
 /* React router */
 import { NavLink } from 'react-router-dom';
 import frenchFlag from '../../img/fr.svg';
+import englishFlag from '../../img/en.svg';
 
 /* DarkMode */
 import DarkMode from '../DarkMode/DarkMode';
@@ -59,7 +60,7 @@ const HeaderPage = ({ showProjects = true }) => {
                     </NavLink>
                 )}
                 <div id="buttons">
-                    <img onClick={() => idioma.selectLanguage('en-US')} src="https://nahuel61920.github.io/Portafoliovirtual/img/en.png" alt="EEUU" />
+                    <img onClick={() => idioma.selectLanguage('en-US')} src={englishFlag} alt="English" />
                     <img onClick={() => idioma.selectLanguage('fr-FR')} src={frenchFlag} alt="Français" />
                 </div>
             </nav>

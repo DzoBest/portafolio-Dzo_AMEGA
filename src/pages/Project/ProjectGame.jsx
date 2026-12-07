@@ -102,7 +102,7 @@ const ProjectGame = () => {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://nahuel61920.github.io/Memorama" target="_blank">https://nahuel61920.github.io/Memorama</a>
+                                <span>Link:</span> <a href="https://github.com/DzoBest/Memorama" target="_blank">https://github.com/DzoBest/Memorama</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -144,7 +144,7 @@ const ProjectGame = () => {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://https://nahuel61920.github.io/Ajedrez2.0/" target="_blank">https://https://nahuel61920.github.io/Ajedrez</a>
+                                <span>Link:</span> <a href="https://github.com/DzoBest/Ajedrez2.0/" target="_blank">https://github.com/DzoBest/Ajedrez</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -186,7 +186,7 @@ const ProjectGame = () => {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://nahuel61920.github.io/Juego-de-la-Serpiente/" target="_blank">https://nahuel61920.github.io/Juego-de-la-Serpiente/</a>
+                                <span>Link:</span> <a href="https://github.com/DzoBest/Juego-de-la-Serpiente/" target="_blank">https://github.com/DzoBest/Juego-de-la-Serpiente/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>
@@ -227,7 +227,7 @@ const ProjectGame = () => {
                                 />
                             </p>
                             <div className="eins-modal-text-2">
-                                <span>Link:</span> <a href="https://nahuel61920.github.io/Preguntas-y-Respuestas/" target="_blank">https://nahuel61920.github.io/Preguntas-y-Respuestas/</a>
+                                <span>Link:</span> <a href="https://github.com/DzoBest/Preguntas-y-Respuestas/" target="_blank">https://github.com/DzoBest/Preguntas-y-Respuestas/</a>
                             </div>
                             <div className="eins-modal-text-3">
                                 <span>

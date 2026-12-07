@@ -1,3 +1,3 @@
-# Portfolio Nahuel61920 1.9.0 🖥️
+# Portfolio de Dzo Junior AMEGA
 
-![preview img](/preview.png)
+Portfolio Data / Software Engineer développé avec React.

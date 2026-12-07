@@ -1,7 +1,5 @@
 import React from 'react';
 import '../../pages/Project/ProjectPage.css'
-import { Link } from 'react-router-dom';
-import { ButtomGet } from '../ButtomGet/ButtomGet';
 
 /* Multi idioma */
 import { FormattedMessage, useIntl } from 'react-intl';
@@ -18,8 +16,8 @@ const projectImages = require.context('../../cv/img', false, /\.png$/);
 
 const projects = [
     { key: 'inventory', image: './gestion_inventaire.png', repository: null },
-    { key: 'events', image: './event-drivent-order.png', repository: null },
-    { key: 'weather', image: './appMeteo.png', repository: null },
+    { key: 'events', image: './event-drivent-order.png', repository: 'https://github.com/DzoBest/event-driven-order-system_rebuild' },
+    { key: 'weather', image: './appMeteo.png', repository: 'https://github.com/DzoBest/appMeteo' },
     { key: 'bank', image: './simulation_bancaire.png', repository: null },
     { key: 'ricochet', image: './ricochet.png', repository: null },
 ];
@@ -113,11 +111,6 @@ const Project = () => {
                     })}
                 </Swiper>
                 <div className="swiper-pagination"></div>
-            </div>
-            <div className='portafolio-btn'>
-                <Link to="/project">
-                    <ButtomGet/>
-                </Link>
             </div>
         </section>
     )

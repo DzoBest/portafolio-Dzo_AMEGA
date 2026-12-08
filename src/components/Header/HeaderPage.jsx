@@ -52,7 +52,7 @@ const HeaderPage = ({ showProjects = true }) => {
                     />
                 </NavLink>
                 {showProjects && (
-                    <NavLink to="/project" offset={-150} duration={500}>
+                    <NavLink to="/projects" offset={-150} duration={500}>
                         <FormattedMessage
                             id='projects'
                             defaultMessage='Projects'

@@ -29,7 +29,11 @@ const About = () => {
         <section className="sobre-mi-seccion" id="sobre-mi">
           <div className="sobre-mi-container">
             <div className="sobre-mi-img-container">
-              <img src={imgabout} alt="" className="sobre-mi-img" />
+              <img
+                src={imgabout}
+                alt="Portrait de Dzo Junior AMEGA"
+                className="sobre-mi-img"
+              />
 
               <a
                 href={cv}

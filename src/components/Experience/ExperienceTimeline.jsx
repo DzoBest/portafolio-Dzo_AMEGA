@@ -42,12 +42,12 @@ const ExperienceTimeline = () => {
       ref={sectionRef}
       aria-labelledby="experience-heading"
     >
-      <h1 className="heading" id="experience-heading">
+      <h2 className="heading" id="experience-heading">
         {intl.formatMessage({
           id: "experience-heading",
           defaultMessage: "Expériences professionnelles",
         })}
-      </h1>
+      </h2>
 
       <div className="experience-timeline">
         <div className="experience-timeline-line" aria-hidden="true" />

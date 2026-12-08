@@ -250,12 +250,12 @@ const EducationTimeline = () => {
 
   return (
     <section className="education-section" aria-labelledby="education-heading">
-      <h1 className="heading" id="education-heading">
+      <h2 className="heading" id="education-heading">
         {intl.formatMessage({
           id: "education-heading",
           defaultMessage: "Formation & Certifications",
         })}
-      </h1>
+      </h2>
 
       <div
         className="education-stats"

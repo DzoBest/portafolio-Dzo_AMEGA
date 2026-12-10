@@ -52,7 +52,8 @@ body.dark section .row .columns h3 {
 }
 
 body.dark section .row .columns h4,
-body.dark section .row .columns ul li p span {
+body.dark section .row .columns ul li p span,
+body.dark .sobre-mi .row .columns ul li p a.about-email {
   color: var(--white);
 }
 
